@@ -1,0 +1,5 @@
+pandas
+sodapy
+python-dotenv
+geopandas
+folium
