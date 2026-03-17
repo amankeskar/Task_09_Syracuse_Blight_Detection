@@ -1,0 +1,35 @@
+============================================================
+  SYRACUSE BLIGHT DETECTION — RISK SUMMARY REPORT
+============================================================
+
+Total properties analysed : 500
+Mean risk score           : 43.8 / 100
+
+Risk Tier Distribution:
+  Critical       2  (0.4%)
+  High         158  (31.6%)
+  Moderate     304  (60.8%)
+  Low           36  (7.2%)
+
+Top 5 Highest-Risk Neighborhoods:
+----------------------------------------
+  Valley               avg score=47.8  high/critical=44.1%
+  Northside            avg score=47.1  high/critical=43.2%
+  Brighton             avg score=43.6  high/critical=34.0%
+  Southside            avg score=43.4  high/critical=30.2%
+  Southwest            avg score=43.4  high/critical=31.2%
+
+Neighborhood Summary (all):
+   neighborhood  n_properties  mean_risk_score  median_risk_score  n_vacant  n_tax_delinquent  n_code_violations  n_high_critical  pct_high_critical
+         Valley            59        47.786064          47.071842        25                19                471               26               44.1
+      Northside            44        47.135855          48.926472         8                20                340               19               43.2
+       Brighton            47        43.578424          42.022595        12                11                381               16               34.0
+      Southside            43        43.439741          43.376014        12                 9                319               13               30.2
+      Southwest            64        43.378918          42.547708        17                12                500               20               31.2
+   Far Eastside            43        43.377854          42.038555         9                 9                310               10               23.3
+  Near Eastside            58        43.359272          42.638218        12                19                418               16               27.6
+     Skunk City            49        43.153156          41.067523         9                20                389               15               30.6
+  Near Westside            47        42.323263          42.030556        13                10                316               12               25.5
+University Hill            46        40.187412          38.124873         7                14                338               13               28.3
+
+============================================================
